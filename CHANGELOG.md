@@ -1,3 +1,9 @@
+## [4.1.9](https://github.com/salesforcecli/plugin-trust/compare/4.1.8...4.1.9) (2026-12-01)
+
+### Bug Fixes
+
+- bump proxy-agent to v8 ([84e864f](https://github.com/salesforcecli/plugin-trust/commit/84e864f09fdcf5636a021a7214f1103ec73ee21e))
+
 ## [4.1.8](https://github.com/salesforcecli/plugin-trust/compare/4.1.7...4.1.8) (2026-11-22)
 
 ### Bug Fixes
