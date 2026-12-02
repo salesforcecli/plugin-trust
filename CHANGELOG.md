@@ -1,3 +1,9 @@
+## [4.1.11](https://github.com/salesforcecli/plugin-trust/compare/4.1.10...4.1.11) (2026-12-02)
+
+### Bug Fixes
+
+- **deps:** bump websocket-driver from 0.7.5 to 0.8.2 ([3d91b83](https://github.com/salesforcecli/plugin-trust/commit/3d91b83edf45ce96e0d4830476869938a8d359fc))
+
 ## [4.1.10](https://github.com/salesforcecli/plugin-trust/compare/4.1.9...4.1.10) (2026-12-02)
 
 ### Bug Fixes
