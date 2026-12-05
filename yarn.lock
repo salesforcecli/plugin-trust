@@ -1926,10 +1926,10 @@
     debug "^4.4.3"
     handlebars "^4.7.10"
 
-"@salesforce/plugin-info@^4.0.27":
-  version "4.0.27"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-info/-/plugin-info-4.0.27.tgz#6af2a754196d9d937aa3b33b1eb0dc9c59525b6d"
-  integrity sha512-4czNjQsoNx2kvcY76LKE6Yo/wb1vTV3oZf6fhSIj2GMliBWFuX/WxFSTwWbNfD/S9dkW21efjiVFwWW3I7A8eg==
+"@salesforce/plugin-info@^4.0.31":
+  version "4.0.31"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-info/-/plugin-info-4.0.31.tgz#8a1fd92c95ab0d6cb105717a9463f55d7241e9ab"
+  integrity sha512-nVw4GLUmhwbhDKYvoRQ7jl5D0pn/TV9oQPx1qpxVGKinrujzyxQrQRLajpGxP4W+zaxKj97UEjJ64CfwjXxq0A==
   dependencies:
     "@inquirer/prompts" "^7.10.1"
     "@jsforce/jsforce-node" "^3.13.1"
@@ -1941,7 +1941,7 @@
     marked "^4.3.0"
     marked-terminal "^4.2.0"
     open "^10.2.0"
-    proxy-agent "^6.5.0"
+    proxy-agent "^8.0.3"
     semver "^7.8.1"
     which "^4"
 
