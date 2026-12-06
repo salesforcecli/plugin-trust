@@ -1,3 +1,9 @@
+## [4.1.14](https://github.com/salesforcecli/plugin-trust/compare/4.1.13...4.1.14) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([3470013](https://github.com/salesforcecli/plugin-trust/commit/3470013548cd71f837bfd09c8e6d4a7e1274fe94))
+
 ## [4.1.13](https://github.com/salesforcecli/plugin-trust/compare/4.1.12...4.1.13) (2026-12-06)
 
 ### Bug Fixes
