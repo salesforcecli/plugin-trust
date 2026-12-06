@@ -15,7 +15,7 @@
     "@salesforce/kit": "^4.0.1",
     "@salesforce/plugin-info": "^4.0.31",
     "@salesforce/sf-plugins-core": "^13.0.4",
-    "cross-spawn": "^7.0.6",
+    "cross-spawn": "^7.1.2",
     "got": "^13.0.0",
     "npm": "^11.21.3",
     "npm-run-path": "^4.0.1",
