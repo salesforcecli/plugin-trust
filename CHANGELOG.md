@@ -1,3 +1,9 @@
+## [4.1.15](https://github.com/salesforcecli/plugin-trust/compare/4.1.14...4.1.15) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.12 to 5.1.17 ([7e583ff](https://github.com/salesforcecli/plugin-trust/commit/7e583ff5dfa5e4e0db1dcc57b83429c9a4188f67))
+
 ## [4.1.14](https://github.com/salesforcecli/plugin-trust/compare/4.1.13...4.1.14) (2026-12-06)
 
 ### Bug Fixes
