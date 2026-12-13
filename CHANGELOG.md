@@ -1,3 +1,9 @@
+## [4.1.16](https://github.com/salesforcecli/plugin-trust/compare/4.1.15...4.1.16) (2026-12-13)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/kit from 4.0.10 to 4.0.12 ([4714f91](https://github.com/salesforcecli/plugin-trust/commit/4714f91f089dc965d8411c61602e829863975a80))
+
 ## [4.1.15](https://github.com/salesforcecli/plugin-trust/compare/4.1.14...4.1.15) (2026-12-13)
 
 ### Bug Fixes
