@@ -1,3 +1,9 @@
+## [4.1.17](https://github.com/salesforcecli/plugin-trust/compare/4.1.16...4.1.17) (2026-12-19)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/plugin-info from 4.0.31 to 4.0.35 ([d15466c](https://github.com/salesforcecli/plugin-trust/commit/d15466c369a5a91b8b6e2d0c68d075ea4b2d9bf1))
+
 ## [4.1.16](https://github.com/salesforcecli/plugin-trust/compare/4.1.15...4.1.16) (2026-12-13)
 
 ### Bug Fixes
