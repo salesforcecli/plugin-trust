@@ -1,3 +1,9 @@
+## [4.1.18](https://github.com/salesforcecli/plugin-trust/compare/4.1.17...4.1.18) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @salesforce/core from 9.6.0 to 9.8.3 ([22b8661](https://github.com/salesforcecli/plugin-trust/commit/22b8661aac40417d05aea69a1998c41af1255a97))
+
 ## [4.1.17](https://github.com/salesforcecli/plugin-trust/compare/4.1.16...4.1.17) (2026-12-19)
 
 ### Bug Fixes
