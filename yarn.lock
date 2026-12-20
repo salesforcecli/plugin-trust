@@ -1824,7 +1824,7 @@
     ts-retry-promise "^0.8.1"
     zod "^4.1.12"
 
-"@salesforce/core@^9.1.10", "@salesforce/core@^9.1.11", "@salesforce/core@^9.1.2", "@salesforce/core@^9.4.5", "@salesforce/core@^9.6.0", "@salesforce/core@^9.8.3":
+"@salesforce/core@^9.1.10", "@salesforce/core@^9.1.11", "@salesforce/core@^9.4.5", "@salesforce/core@^9.6.0", "@salesforce/core@^9.8.3":
   version "9.8.3"
   resolved "https://registry.yarnpkg.com/@salesforce/core/-/core-9.8.3.tgz#63743eec814c1b3f1bac8c494e872f256bc78213"
   integrity sha512-irHcCqBE8GliL5j2QDmwjsWbCe5tQmxPd8p9aj9kJp1S9tVDUjKjo0hBEsW6ZrsVJZaxkukL2yYn2r1iQNfcig==
@@ -1904,12 +1904,12 @@
   dependencies:
     "@salesforce/ts-types" "^3.2.4"
 
-"@salesforce/o11y-reporter@1.8.5":
-  version "1.8.5"
-  resolved "https://registry.yarnpkg.com/@salesforce/o11y-reporter/-/o11y-reporter-1.8.5.tgz#caf552a5fe6dfc399e7e356d0195aff7bfd5b2a0"
-  integrity sha512-XYtfHHwa/z9jFC3P1QU1hE3mhT5WsMB7hpC9um3Av9Iz74K8sGPaMVFQdkZ/Wy44t4dmGLum4pTtCbfmW42i0w==
+"@salesforce/o11y-reporter@1.12.0":
+  version "1.12.0"
+  resolved "https://registry.yarnpkg.com/@salesforce/o11y-reporter/-/o11y-reporter-1.12.0.tgz#0407997e444a5705b47727da55a4744dd6eae7d1"
+  integrity sha512-Ey55qf1GKdEuAgtmrgNqom4XFzWxq6T+qEWYyjfrOiyFDb9N4ktM1ly1a4iVlZ4LJNZgB3GveLNDvEXnnJ39wQ==
   dependencies:
-    o11y "^264.18.0"
+    o11y "266.24.0"
     o11y_schema "^264.84.0"
 
 "@salesforce/plugin-command-reference@^3.1.163":
@@ -1945,16 +1945,16 @@
     semver "^7.8.1"
     which "^4"
 
-"@salesforce/plugin-telemetry@^4.2.10":
-  version "4.2.10"
-  resolved "https://registry.yarnpkg.com/@salesforce/plugin-telemetry/-/plugin-telemetry-4.2.10.tgz#8e0d8b010f6eabcca8819514a755c6bd06161d44"
-  integrity sha512-K5dgGHrM8jEEy5mZtE48luP8WJ5iM6Lps+h+warsQMZU4emwiKZMfHazyWd2fRz6zwFcbRY40mQ8zyDoL94Atg==
+"@salesforce/plugin-telemetry@^4.3.5":
+  version "4.3.5"
+  resolved "https://registry.yarnpkg.com/@salesforce/plugin-telemetry/-/plugin-telemetry-4.3.5.tgz#2a61d404ae4487e3e806fe2b1308088b41d05f77"
+  integrity sha512-ldF0GXXTZJ9bJ3Gt8747wxw8B1TJfBvrkUtkUQUMf2szZY1AiesVhSU6PiMli4IM6bdUthdlh8r+UaupKVSOKA==
   dependencies:
     "@oclif/core" "^5.0.0"
     "@salesforce/core" "^9.4.5"
-    "@salesforce/kit" "^4.0.0"
-    "@salesforce/sf-plugins-core" "^13.0.4"
-    "@salesforce/telemetry" "^7.0.4"
+    "@salesforce/kit" "^4.0.10"
+    "@salesforce/sf-plugins-core" "^13.0.14"
+    "@salesforce/telemetry" "^7.1.26"
     "@salesforce/ts-types" "^3.0.1"
     debug "^4.4.3"
 
@@ -1979,18 +1979,18 @@
     cli-progress "^3.12.0"
     terminal-link "^3.0.0"
 
-"@salesforce/telemetry@^7.0.4":
-  version "7.0.6"
-  resolved "https://registry.yarnpkg.com/@salesforce/telemetry/-/telemetry-7.0.6.tgz#54b30d782353228dcd74d23e34fa4dfb8676e26c"
-  integrity sha512-Pf03Fonz3Pnk0iTpkR92ED1B+BW9Il6eApA7wC7sKpbBX6/Nc+MFRdfUmxIVlXwHQS8mydtaol3RvTaytp0/8Q==
+"@salesforce/telemetry@^7.1.26":
+  version "7.1.28"
+  resolved "https://registry.yarnpkg.com/@salesforce/telemetry/-/telemetry-7.1.28.tgz#a521da130a9a6120fef4822fbfc0d3d7d956c80a"
+  integrity sha512-LJVWHYFL23wso6l/KFH6TFDu1tPuerEnFyQf4qxVKh8I5i1kSGmInAfGxVdUPdMBBAKaoEanRz9sjsG86HFuOw==
   dependencies:
-    "@salesforce/core" "^9.1.2"
-    "@salesforce/kit" "^4.0.0"
-    "@salesforce/o11y-reporter" "1.8.5"
+    "@salesforce/core" "^9.6.0"
+    "@salesforce/kit" "^4.0.10"
+    "@salesforce/o11y-reporter" "1.12.0"
     applicationinsights "^2.9.8"
     got "^11"
     o11y_schema "^260.65.0"
-    proxy-agent "^6.5.0"
+    proxy-agent "^8.0.3"
 
 "@salesforce/ts-sinon@^1.4.45":
   version "1.4.45"
@@ -2255,11 +2255,6 @@
   version "3.4.4"
   resolved "https://registry.yarnpkg.com/@tony.ganchev/eslint-plugin-header/-/eslint-plugin-header-3.4.4.tgz#7cda6401851b801d5d7b02bbdf82a15e5174a08a"
   integrity sha512-O3PDvjikVWECu078bLdRb2HwjVgR+wa7D0GX8gN1A8axlgEc7tordHOoEYcKRVxGcAw7bxXjwiKGXaY17qXD+Q==
-
-"@tootallnate/quickjs-emscripten@^0.23.0":
-  version "0.23.0"
-  resolved "https://registry.npmjs.org/@tootallnate/quickjs-emscripten/-/quickjs-emscripten-0.23.0.tgz"
-  integrity sha512-C5Mc6rdnsaJDjO3UpGW/CQTHtCKaYlScZTly4JIu97Jxo/odCiH0ITnDXSJPTOrEKk/ycSZ0AOgTmkDtkOsvIA==
 
 "@tsconfig/node10@^1.0.7":
   version "1.0.12"
@@ -3068,11 +3063,6 @@ baseline-browser-mapping@^2.11.12:
   resolved "https://registry.yarnpkg.com/baseline-browser-mapping/-/baseline-browser-mapping-2.11.13.tgz#660073103c1bee93e54df55f117b7528adf6af19"
   integrity sha512-k9HNuUVMlqVjQ9UHzfPjIqiDbWw7WqT1AoT7GL8VwvF3r0ZfArtgiSPAlmupyNquNgOJHTuH4CKYf8ttMTWBTQ==
 
-basic-ftp@^5.0.2:
-  version "5.3.1"
-  resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-5.3.1.tgz#3148ee9af43c0522514a4f973fecb1d3cbb6d71e"
-  integrity sha512-bopVNp6ugyA150DDuZfPFdt1KZ5a94ZDiwX4hMgZDzF+GttD80lEy8kj98kbyhLXnPvhtIo93mdnLIjpCAeeOw==
-
 basic-ftp@^6.2.4:
   version "6.2.6"
   resolved "https://registry.yarnpkg.com/basic-ftp/-/basic-ftp-6.2.6.tgz#84905c94db0e10415c9ba4ce61b30bc38875905a"
@@ -3720,11 +3710,6 @@ data-uri-to-buffer@8.0.0:
   resolved "https://registry.yarnpkg.com/data-uri-to-buffer/-/data-uri-to-buffer-8.0.0.tgz#c642ffbc96d8fae76cccecbad43cbddd7818c785"
   integrity sha512-6UHfyCux51b8PTGDgveqtz1tvphBku5DrMKKJbFAZAJOI2zsjDpDoYE1+QGj7FOMS4BdTFNJsJiR3zEB0xH0yQ==
 
-data-uri-to-buffer@^6.0.2:
-  version "6.0.2"
-  resolved "https://registry.npmjs.org/data-uri-to-buffer/-/data-uri-to-buffer-6.0.2.tgz"
-  integrity sha512-7hvf7/GW8e86rW0ptuwS3OcBGDjIi6SZva7hCyWC0yYry2cOPmLIjXAUHI6DK2HsnwJd9ifmt57i8eV2n4YNpw==
-
 dateformat@^4.6.3:
   version "4.6.3"
   resolved "https://registry.npmjs.org/dateformat/-/dateformat-4.6.3.tgz"
@@ -3808,15 +3793,6 @@ degenerator@7.0.2:
   version "7.0.2"
   resolved "https://registry.yarnpkg.com/degenerator/-/degenerator-7.0.2.tgz#58c5431e5a497a249988e36ff6a6c41a7270c92b"
   integrity sha512-j47S7YEAqh4U3UR355ts14Ipq0Zgn+AaMRdJuoyF7Ry2eSazevFvaviLMp0iOXAq7/FiBs3/33UIkE7rWRoLWQ==
-  dependencies:
-    ast-types "^0.13.4"
-    escodegen "^2.1.0"
-    esprima "^4.0.1"
-
-degenerator@^5.0.0:
-  version "5.0.1"
-  resolved "https://registry.npmjs.org/degenerator/-/degenerator-5.0.1.tgz"
-  integrity sha512-TllpMR/t0M5sqCXfj85i4XaAzxmS5tVA16dqvdkMwGmzI+dXLXnw3J+3Vdv7VKw+ThlTMboK6i9rnZ6Nntj5CQ==
   dependencies:
     ast-types "^0.13.4"
     escodegen "^2.1.0"
@@ -4675,15 +4651,6 @@ get-uri@8.0.2:
     data-uri-to-buffer "8.0.0"
     debug "^4.3.4"
 
-get-uri@^6.0.1:
-  version "6.0.5"
-  resolved "https://registry.npmjs.org/get-uri/-/get-uri-6.0.5.tgz"
-  integrity sha512-b1O07XYq8eRuVzBNgJLstU6FYc1tS6wnMtF1I1D9lE8LxZSOGZ7LhxN54yPP6mGw5f2CkXY2BQUL9Fx41qvcIg==
-  dependencies:
-    basic-ftp "^5.0.2"
-    data-uri-to-buffer "^6.0.2"
-    debug "^4.3.4"
-
 git-raw-commits@^2.0.11:
   version "2.0.11"
   resolved "https://registry.npmjs.org/git-raw-commits/-/git-raw-commits-2.0.11.tgz"
@@ -5001,7 +4968,7 @@ http-proxy-agent@9.1.0:
     debug "^4.3.4"
     proxy-agent-negotiate "1.1.0"
 
-http-proxy-agent@^7.0.0, http-proxy-agent@^7.0.1:
+http-proxy-agent@^7.0.0:
   version "7.0.2"
   resolved "https://registry.npmjs.org/http-proxy-agent/-/http-proxy-agent-7.0.2.tgz"
   integrity sha512-T1gkAiYYDWYx3V5Bmyu7HcfcvL7mUrTWiM6yOfa3PIphViJ/gFPbvidQ+veqSOHci/PxBcDabeUNCzpOODJZig==
@@ -5034,7 +5001,7 @@ https-proxy-agent@9.1.0:
     debug "^4.3.4"
     proxy-agent-negotiate "1.1.0"
 
-https-proxy-agent@^7.0.0, https-proxy-agent@^7.0.1, https-proxy-agent@^7.0.6:
+https-proxy-agent@^7.0.0, https-proxy-agent@^7.0.1:
   version "7.0.6"
   resolved "https://registry.npmjs.org/https-proxy-agent/-/https-proxy-agent-7.0.6.tgz"
   integrity sha512-vK9P5/iUfdl95AI+JVyUuIcVtd4ofvtrOr3HNtM2yxC9bnMbEdp3x01OhQNnjb8IJYi38VlTE3mBXwcfvywuSw==
@@ -6772,10 +6739,10 @@ nyc@^17.1.0:
     test-exclude "^6.0.0"
     yargs "^15.0.2"
 
-o11y@^264.18.0:
-  version "264.26.0"
-  resolved "https://registry.yarnpkg.com/o11y/-/o11y-264.26.0.tgz#65f4fdd86ff0f47c4506c2442184543b23959006"
-  integrity sha512-2O5K+x57FUxCK9Rh1g77eljhWXVafsxMO4h3xBu6sXJe3tDNYXjXqDJMvwB7b/yi4C6p8PgLqyA+iM+qvN2fgw==
+o11y@266.24.0:
+  version "266.24.0"
+  resolved "https://registry.yarnpkg.com/o11y/-/o11y-266.24.0.tgz#8398211eefd5243d53bb69e83ffaeedf1937e93d"
+  integrity sha512-FxEc40KoHlbKUct8G4QoC/Knlyc5tBLFRPZVJDiwMGWkzb/wqkNtOFl8NrJ2QPudNHX1cV1Ji0TAnYFVlKZTlw==
   dependencies:
     o11y_schema "264.105.0"
     protobufjs "7.5.6"
@@ -6957,34 +6924,12 @@ pac-proxy-agent@9.1.1:
     quickjs-wasi "^3.0.0"
     socks-proxy-agent "10.1.0"
 
-pac-proxy-agent@^7.1.0:
-  version "7.2.0"
-  resolved "https://registry.npmjs.org/pac-proxy-agent/-/pac-proxy-agent-7.2.0.tgz"
-  integrity sha512-TEB8ESquiLMc0lV8vcd5Ql/JAKAoyzHFXaStwjkzpOpC5Yv+pIzLfHvjTSdf3vpa2bMiUQrg9i6276yn8666aA==
-  dependencies:
-    "@tootallnate/quickjs-emscripten" "^0.23.0"
-    agent-base "^7.1.2"
-    debug "^4.3.4"
-    get-uri "^6.0.1"
-    http-proxy-agent "^7.0.0"
-    https-proxy-agent "^7.0.6"
-    pac-resolver "^7.0.1"
-    socks-proxy-agent "^8.0.5"
-
 pac-resolver@9.0.2:
   version "9.0.2"
   resolved "https://registry.yarnpkg.com/pac-resolver/-/pac-resolver-9.0.2.tgz#1e846d279f56b077a7cb0579bfc0f992d6efee69"
   integrity sha512-FyLebKd2X1SzQAc6P+AAgWRGnAgEAYEwn1oJucBIdQivJ50dV3Lndjqso4mebnHiLaYeHtVaDfSL33BJYLi7QA==
   dependencies:
     degenerator "7.0.2"
-    netmask "^2.0.2"
-
-pac-resolver@^7.0.1:
-  version "7.0.1"
-  resolved "https://registry.npmjs.org/pac-resolver/-/pac-resolver-7.0.1.tgz"
-  integrity sha512-5NPgf87AT2STgwa2ntRMr45jTKrYBGkVU36yT0ig/n/GMAa3oPqhZfIQ2kMEimReg0+t9kZViDVZ83qfVUlckg==
-  dependencies:
-    degenerator "^5.0.0"
     netmask "^2.0.2"
 
 package-hash@^4.0.0:
@@ -7379,20 +7324,6 @@ proxy-agent-negotiate@1.1.0:
   resolved "https://registry.yarnpkg.com/proxy-agent-negotiate/-/proxy-agent-negotiate-1.1.0.tgz#de7d37aede9d71e74346125d6f484fac8092b615"
   integrity sha512-N8IBcM3UgCVzz2L2Lqv8DVntDnnC8/hiV4nEDUPkqq72TPUgYWjQc+bdZlBPZK9LzPAvOY//gAt0S0DApoOXWQ==
 
-proxy-agent@^6.5.0:
-  version "6.5.0"
-  resolved "https://registry.npmjs.org/proxy-agent/-/proxy-agent-6.5.0.tgz"
-  integrity sha512-TmatMXdr2KlRiA2CyDu8GqR8EjahTG3aY3nXjdzFyoZbmB8hrBsTyMezhULIXKnC0jpfjlmiZ3+EaCzoInSu/A==
-  dependencies:
-    agent-base "^7.1.2"
-    debug "^4.3.4"
-    http-proxy-agent "^7.0.1"
-    https-proxy-agent "^7.0.6"
-    lru-cache "^7.14.1"
-    pac-proxy-agent "^7.1.0"
-    proxy-from-env "^1.1.0"
-    socks-proxy-agent "^8.0.5"
-
 proxy-agent@^8.0.3:
   version "8.0.3"
   resolved "https://registry.yarnpkg.com/proxy-agent/-/proxy-agent-8.0.3.tgz#c46bd7efcefd8c5bbab106dae321ba8fc08cc243"
@@ -7406,11 +7337,6 @@ proxy-agent@^8.0.3:
     pac-proxy-agent "9.1.1"
     proxy-from-env "^2.0.0"
     socks-proxy-agent "10.1.0"
-
-proxy-from-env@^1.1.0:
-  version "1.1.0"
-  resolved "https://registry.npmjs.org/proxy-from-env/-/proxy-from-env-1.1.0.tgz"
-  integrity sha512-D+zkORCbA9f1tdWRK0RaCR3GPv50cMxcrz4X8k5LTSUD1Dkw47mKJEZQNunItRTkWwgtaUSo1RVFRIG9ZXiFYg==
 
 proxy-from-env@^2.0.0:
   version "2.1.0"
@@ -7962,7 +7888,7 @@ socks-proxy-agent@10.1.0:
     debug "^4.3.4"
     socks "^2.8.3"
 
-socks-proxy-agent@^8.0.3, socks-proxy-agent@^8.0.5:
+socks-proxy-agent@^8.0.3:
   version "8.0.5"
   resolved "https://registry.npmjs.org/socks-proxy-agent/-/socks-proxy-agent-8.0.5.tgz"
   integrity sha512-HehCEsotFqbPW9sJ8WVYB6UbmIMv7kUUORIF2Nncq4VQvBfNBLibW9YZR5dlYCSUhwcD628pRllm7n+E+YTzJw==
