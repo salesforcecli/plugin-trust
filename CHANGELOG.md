@@ -1,3 +1,9 @@
+## [4.1.20](https://github.com/salesforcecli/plugin-trust/compare/4.1.19...4.1.20) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.2.0 to 4.3.0 ([f4e7f18](https://github.com/salesforcecli/plugin-trust/commit/f4e7f18f98f82763ab19047f9112656b05740b9b))
+
 ## [4.1.19](https://github.com/salesforcecli/plugin-trust/compare/4.1.18...4.1.19) (2026-12-20)
 
 ### Bug Fixes
