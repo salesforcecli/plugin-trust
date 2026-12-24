@@ -1,3 +1,9 @@
+## [4.1.21](https://github.com/salesforcecli/plugin-trust/compare/4.1.20...4.1.21) (2026-12-24)
+
+### Bug Fixes
+
+- **deps:** bump postcss-selector-parser from 7.1.6 to 7.2.1 ([e37eb37](https://github.com/salesforcecli/plugin-trust/commit/e37eb3774252207177bc6747d7578ee0ef72ac31))
+
 ## [4.1.20](https://github.com/salesforcecli/plugin-trust/compare/4.1.19...4.1.20) (2026-12-24)
 
 ### Bug Fixes
