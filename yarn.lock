@@ -1526,7 +1526,7 @@
     node-gyp "^12.1.0"
     proc-log "^6.0.0"
 
-"@oclif/core@^5.0.0", "@oclif/core@^5.1.14", "@oclif/core@^5.1.17", "@oclif/core@^5.1.18":
+"@oclif/core@^5.0.0", "@oclif/core@^5.1.17", "@oclif/core@^5.1.18":
   version "5.1.18"
   resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.18.tgz#808caf87e5d8feacf4aa239351ef6a1cd5031c35"
   integrity sha512-+xOC24L+EkmOD6dag7+8YVwg3gBZMLwGfy5AvUB8u3tCyAy1y4oeg0xRczAHbNHeLdGLhmQNnDX5oBP6a7UHKg==
@@ -1550,12 +1550,12 @@
     wrap-ansi "^7.0.0"
     wsl-utils "^0.4.0"
 
-"@oclif/plugin-command-snapshot@^6.0.15":
-  version "6.0.15"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-command-snapshot/-/plugin-command-snapshot-6.0.15.tgz#b157157c0f50eec8afd7e350150bef3e0329b7a6"
-  integrity sha512-wA1L71UOkug2JXJvKwLn5+V7MRIYwUSHK2sMspYh8aFYeEPE4qHyhubh0OZvieypbLBBq+twJt96i8LOoW3VKQ==
+"@oclif/plugin-command-snapshot@^6.0.19":
+  version "6.0.19"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-command-snapshot/-/plugin-command-snapshot-6.0.19.tgz#2c221c46acd7747b57c8ac4fa99aa403ed35ae6c"
+  integrity sha512-pLLjYcKXdBBZrIIsmqi1Ob0LFZH5boYkWvtwXztXh/ZXqMb6merYYZHnIH3YzJSIeMe0V9hhU3HzNHciHNGkYA==
   dependencies:
-    "@oclif/core" "^5.1.14"
+    "@oclif/core" "^5.1.18"
     ansis "^3.17.0"
     globby "^14.1.0"
     just-diff "^5.2.0"
