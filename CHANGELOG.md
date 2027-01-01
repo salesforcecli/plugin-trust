@@ -1,3 +1,9 @@
+## [4.1.23](https://github.com/salesforcecli/plugin-trust/compare/4.1.22...4.1.23) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.23.1 to 8.23.4 ([e1f8502](https://github.com/salesforcecli/plugin-trust/commit/e1f850241341e6a9369be3b98d771cb7ca258684))
+
 ## [4.1.22](https://github.com/salesforcecli/plugin-trust/compare/4.1.21...4.1.22) (2027-01-01)
 
 ### Bug Fixes
