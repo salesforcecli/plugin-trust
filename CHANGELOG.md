@@ -1,3 +1,9 @@
+## [4.1.24](https://github.com/salesforcecli/plugin-trust/compare/4.1.23...4.1.24) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump js-yaml from 3.15.2 to 3.15.3 ([548f294](https://github.com/salesforcecli/plugin-trust/commit/548f2948290a4c38d87f37bc04b1ac4137cd06cf))
+
 ## [4.1.23](https://github.com/salesforcecli/plugin-trust/compare/4.1.22...4.1.23) (2027-01-01)
 
 ### Bug Fixes
