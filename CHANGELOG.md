@@ -1,3 +1,9 @@
+## [4.1.22](https://github.com/salesforcecli/plugin-trust/compare/4.1.21...4.1.22) (2027-01-01)
+
+### Bug Fixes
+
+- **deps:** bump @isaacs/nonrecursive-glob-match from 1.1.0 to 1.1.15 ([d28a4a7](https://github.com/salesforcecli/plugin-trust/commit/d28a4a72a10d616ed80d2beeb53c3700f0d0341c))
+
 ## [4.1.21](https://github.com/salesforcecli/plugin-trust/compare/4.1.20...4.1.21) (2026-12-24)
 
 ### Bug Fixes
