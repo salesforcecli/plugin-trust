@@ -1754,15 +1754,15 @@
   resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.2.tgz#78d476333d85d5b1c792e257bca74ba080da49a4"
   integrity sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==
 
-"@salesforce/cli-plugins-testkit@^5.3.96":
-  version "5.3.96"
-  resolved "https://registry.yarnpkg.com/@salesforce/cli-plugins-testkit/-/cli-plugins-testkit-5.3.96.tgz#d4e85f3e126a36c819ef05e4b93b55ff3c13c215"
-  integrity sha512-gqeT4PPsmZQplfPTeNJSPOrk0g8Ee3ghjZPtZ3JxWLC1nYS7l4r4iJXlrTA2p48WxEgSEfP2bfCBu6vvCiVJSg==
+"@salesforce/cli-plugins-testkit@^5.3.103":
+  version "5.3.103"
+  resolved "https://registry.yarnpkg.com/@salesforce/cli-plugins-testkit/-/cli-plugins-testkit-5.3.103.tgz#7c2f65fdc37b87d64e83d1a5bf2350ddbd383ab5"
+  integrity sha512-x8XIq36tRlRH9TK1G7ofwmGjeijMlbRESgXTW5XOMj8Gsu2yZaARNJx0C3mw832CS+QMof6SVH7vm3+CRPFJhA==
   dependencies:
-    "@salesforce/core" "^9.6.0"
-    "@salesforce/kit" "^4.0.10"
+    "@salesforce/core" "^9.8.3"
+    "@salesforce/kit" "^4.0.12"
     "@salesforce/ts-types" "^3.2.4"
-    "@types/shelljs" "^0.10.0"
+    "@types/shelljs" "^0.10.1"
     debug "^4.4.3"
     jszip "^3.10.2"
     shelljs "^0.10.0"
@@ -2402,10 +2402,10 @@
   resolved "https://registry.yarnpkg.com/@types/semver/-/semver-7.8.0.tgz#0bfe3ec51f5e9615bc317174cd5b88ea08b7fc2f"
   integrity sha512-1mAINjtQCXXeLkJ9ehXkwOcBpqtLxiVtKhpUf83DdRNdQKV0iXZpaHYqRr7nj+wvxuJzoAmAwXI+sCNMv1CzLQ==
 
-"@types/shelljs@^0.10.0":
-  version "0.10.0"
-  resolved "https://registry.npmjs.org/@types/shelljs/-/shelljs-0.10.0.tgz"
-  integrity sha512-OEfyhE5Ox+FeoHbhrEDwm0kXxntO6nsyMRCFvNsIBHPZu5rV1w2OjPcLclaC/IZ1TlzZPgbeMfwAZEi5N238yQ==
+"@types/shelljs@^0.10.1":
+  version "0.10.1"
+  resolved "https://registry.yarnpkg.com/@types/shelljs/-/shelljs-0.10.1.tgz#22538cb8f00009930200ccd9c387d55414835b5f"
+  integrity sha512-LcgJgQ+aiMFWajtJPfCPAwyJnDWq4q7sQ4e4TZ31YPctkRiohCq3l7K/yRdE/6x/5S1nc35582qVAnkdEUoU5g==
   dependencies:
     "@types/node" "*"
     fast-glob "^3.3.2"
